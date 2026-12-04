@@ -1516,6 +1516,7 @@ html body.hp-page #wrapper h2.hp-eyebrow:not(#_):not(#__) {
 .hp-page #wsite-content p.hp-team__intro { font-family: "Montserrat", sans-serif !important; font-size: 16px !important; line-height: 1.75 !important; color: #3d3532 !important; max-width: 720px; margin: 0 auto 48px !important; text-align: center !important; }
 .hp-page .hp-team__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; max-width: 1180px; margin: 0 auto; }
 .hp-page .hp-member img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 18px; }
+.hp-page a.hp-member__photo { display: block; }
 .hp-page #wsite-content h3.hp-member__name { font-size: 24px !important; color: #1F1A18 !important; margin: 0 0 4px !important; text-align: left !important; }
 .hp-page #wsite-content p.hp-member__role { font-family: "Montserrat", sans-serif !important; font-size: 14px !important; color: #4a4441 !important; margin: 0 0 12px !important; text-align: left !important; }
 .hp-page #wsite-content p.hp-member__book { margin: 0 !important; text-align: left !important; }
@@ -1745,6 +1746,7 @@ html body img.team-photo.is-colour { filter: none; }
 /* Booking box: matched dentist pick (steers bookings to Dr Anna / Dr Mac). */
 #wsite-content .booking-box .booking-box__pick { display: flex; gap: 16px; align-items: center; margin: 22px 0 6px; padding: 16px 0 0; border-top: 1px solid #ddd3c4; }
 #wsite-content .booking-box img.booking-box__pick-photo { width: 64px; height: 80px; object-fit: cover; flex-shrink: 0; }
+#wsite-content .booking-box a.booking-box__pick-photo-link { display: block; flex-shrink: 0; }
 #wsite-content .booking-box p.booking-box__pick-line { font-size: 14px !important; line-height: 1.55 !important; color: #3d3532 !important; margin: 0 0 8px !important; }
 #wsite-content .booking-box a.booking-box__pick-link { font-family: "Oranienbaum", serif !important; font-size: 19px; text-transform: uppercase; letter-spacing: 0.04em; color: #7a5f45 !important; text-decoration: underline !important; text-decoration-color: #ddd3c4 !important; text-underline-offset: 5px; }
 
