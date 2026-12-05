@@ -2140,3 +2140,6 @@ html body #wrapper .sv-smile__qr p:not(#_) { font-family: "Montserrat", sans-ser
   .sv-page .sv-smile__qr { display: none; }
   html body #wrapper .sv-smile h2.sv-smile__title:not(#_) { font-size: 30px !important; }
 }
+
+/* Looping video in a card image slot (checkup "A thorough look", 2026-12-05) */
+.pe-page .pe-card__img video { width: 100%; height: 100%; object-fit: cover; display: block; }
