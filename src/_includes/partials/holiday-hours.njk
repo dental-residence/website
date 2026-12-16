@@ -1,0 +1,19 @@
+{#- Christmas 2026 hours. base.njk puts this above the weekly hours in every
+    page's "Opening Hours" block. Removes itself from 4 Jan 2027 (Sydney time);
+    after that, delete this file and its block in base.njk, or reuse it. -#}
+<div class="ct-holiday" id="holiday-hours">
+<p class="ct-holiday__title">Christmas &amp; New Year</p>
+<dl class="ct-hours">
+<div><dt>Thu 24 Dec</dt><dd>10am – 2pm</dd></div>
+<div><dt>Fri 25 – Sun 27 Dec</dt><dd>Closed</dd></div>
+<div><dt>Mon 28 Dec</dt><dd>9am – 6pm</dd></div>
+<div><dt>Tue 29 – Wed 30 Dec</dt><dd>Closed</dd></div>
+<div><dt>Thu 31 Dec</dt><dd>9am – 1pm</dd></div>
+<div><dt>Fri 1 Jan</dt><dd>Closed</dd></div>
+<div><dt>Sat 2 Jan</dt><dd>8am – 2pm</dd></div>
+<div><dt>Sun 3 Jan</dt><dd>Closed</dd></div>
+</dl>
+<p class="ct-holiday__note">Back to normal hours from Monday 4 January.</p>
+<p class="ct-holiday__title">Normal hours</p>
+</div>
+<script>if (Date.now() >= Date.parse('2027-01-04T00:00:00+11:00')) document.getElementById('holiday-hours').remove();</script>

@@ -60,6 +60,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div id="wrapper">
 			<div class="bg-wrapper">
 				{% import "partials/nav.njk" as navmenu %}<div id="navigation">{{ navmenu.menu(nav, navActive, navActiveSub) }}</div>
+{#- Holiday hours above the weekly hours (see partials/holiday-hours.njk). -#}
+{% set holidayHours %}{% include "partials/holiday-hours.njk" %}<dl class="ct-hours">{% endset %}{% set content = content | replace('<dl class="ct-hours">', holidayHours) %}
 {% if booking %}{% set bookingBox %}{% include "partials/booking-box.njk" %}{% endset %}{{ content | replace("<!-- booking-box -->", bookingBox) | safe }}{% else %}{{ content | safe }}{% endif %}
 <div id="footer"{% if 'no-header' not in bodyClass %} style="background-color: #FFFFFF"{% endif %}>
 				{% include "partials/footer-content.njk" %}
