@@ -68,6 +68,19 @@
     "page": "/cosmetic-dentistry.html",
     "treatmentId": 72066
   },
+  "implant-consult": {
+    "name": "Implant Consultation",
+    "who": "Dr Anna Yip",
+    "length": "30 min",
+    "for": "A consultation with Dr Anna to find out whether an implant, a bridge or dentures suits you.",
+    "expect": [
+      "We talk about the gap and what you would like",
+      "We look at your teeth and explain your options",
+      "Costs are explained before you decide anything"
+    ],
+    "page": "/dental-implants.html",
+    "treatmentId": 72066
+  },
   "invisalign": {
     "name": "Invisalign Consultation",
     "who": "Dr Simon Khalil",
