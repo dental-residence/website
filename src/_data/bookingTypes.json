@@ -44,7 +44,7 @@
   },
   "emergency": {
     "name": "Toothache or Dental Emergency",
-    "who": "Dr Anna Yip, Dr Mac Dean or Dr Simon Khalil",
+    "who": "Dr Anna Yip or Dr Mac Dean",
     "length": "45 min",
     "for": "Tooth pain, swelling, or a broken or knocked-out tooth.",
     "expect": [
@@ -96,7 +96,7 @@
   },
   "filling": {
     "name": "Filling or Tooth Repair",
-    "who": "Dr Anna Yip, Dr Mac Dean, Dr Simon Khalil or Rita Chen (Oral Health Therapist)",
+    "who": "Dr Anna Yip, Dr Mac Dean or Rita Chen (Oral Health Therapist)",
     "length": "30–45 min",
     "for": "A hole in a tooth, a chipped tooth, or a filling that has broken or fallen out.",
     "expect": [
@@ -122,7 +122,7 @@
   },
   "dentures": {
     "name": "Dentures - Consultation",
-    "who": "Dr Anna Yip, Dr Mac Dean or Dr Simon Khalil",
+    "who": "Dr Anna Yip or Dr Mac Dean",
     "length": "30 min",
     "for": "A consultation about new dentures, a repair, or the dentures you have now.",
     "expect": [
@@ -135,7 +135,7 @@
   },
   "crown": {
     "name": "Same-Day Crown - Consultation",
-    "who": "Dr Anna Yip, Dr Mac Dean or Dr Simon Khalil",
+    "who": "Dr Anna Yip or Dr Mac Dean",
     "length": "30 min",
     "for": "Find out if a crown is right for a broken or badly damaged tooth.",
     "expect": [
@@ -162,7 +162,7 @@
   },
   "gum": {
     "name": "Gum Health & Deep Clean",
-    "who": "Dr Anna Yip, Dr Mac Dean, Dr Simon Khalil or Rita Chen (Oral Health Therapist)",
+    "who": "Dr Anna Yip, Dr Mac Dean or Rita Chen (Oral Health Therapist)",
     "length": "60 min",
     "for": "Bleeding, sore or receding gums, or a deeper clean than a regular check-up.",
     "expect": [
@@ -178,7 +178,7 @@
     "name": "Consultation with Dr Simon Khalil",
     "who": "Dr Simon Khalil",
     "length": "30 min",
-    "for": "A consultation with Dr Simon Khalil to discuss your concerns and treatment options. This is a discussion appointment, so no treatment is done on the day.",
+    "for": "A consultation with Dr Simon Khalil about tooth removal or oral surgery, root canal treatment, cosmetic dentistry or facial aesthetics. This is a discussion appointment, so no treatment is done on the day.",
     "expect": [],
     "treatmentId": 47973
   }
