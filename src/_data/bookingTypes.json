@@ -44,7 +44,7 @@
   },
   "emergency": {
     "name": "Toothache or Dental Emergency",
-    "who": "Dr Anna Yip or Dr Mac Dean",
+    "who": "Dr Anna Yip, Dr Mac Dean or Dr Simon Khalil",
     "length": "45 min",
     "for": "Tooth pain, swelling, or a broken or knocked-out tooth.",
     "expect": [
